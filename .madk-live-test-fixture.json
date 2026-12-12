@@ -1,0 +1,8 @@
+{
+  "schema_version": "1.0",
+  "fixture_type": "madk-live-business-fixture",
+  "business_repository": "weiyuzzz/madk-live-business",
+  "handoff_branch": "madk-live/checkpoint",
+  "checkpoint_commit": "56231ea1c8d2fe19e7ea8faa1781259bea78f3d7",
+  "diverged_checkpoint_commit": "c82abe486bc754ec735395c0b98c0d4dc1727f0e"
+}
