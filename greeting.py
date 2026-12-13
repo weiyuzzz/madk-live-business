@@ -14,3 +14,9 @@ def greet(name: str) -> str:
     if not cleaned_name:
         cleaned_name = "world"
     return f"Hello, {cleaned_name}!"
+
+
+def farewell(name: str) -> str:
+    """Say goodbye, defaulting to world for blank names."""
+    cleaned_name = name.strip() or "world"
+    return f"Goodbye, {cleaned_name}!"
